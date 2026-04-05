@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server'
-import { stripe, PLATFORM_FEE_PERCENT } from '@/lib/stripe'
+import { getStripe, PLATFORM_FEE_PERCENT } from '@/lib/stripe'
 import { createClient } from '@/lib/supabase/server'
 
 export async function POST(request: NextRequest) {
@@ -27,6 +27,7 @@ export async function POST(request: NextRequest) {
   const amountCents = Math.round(job.price * 100)
   const platformFeeCents = Math.round(amountCents * PLATFORM_FEE_PERCENT)
 
+  const stripe = getStripe()
   const paymentIntent = await stripe.paymentIntents.create({
     amount: amountCents,
     currency: 'cad',

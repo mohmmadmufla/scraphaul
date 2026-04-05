@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server'
-import { stripe, PLATFORM_FEE_PERCENT } from '@/lib/stripe'
+import { getStripe, PLATFORM_FEE_PERCENT } from '@/lib/stripe'
 import { createClient } from '@supabase/supabase-js'
 
 // Use service role for webhook (bypasses RLS)
@@ -14,6 +14,7 @@ export async function POST(request: NextRequest) {
   const body = await request.text()
   const sig = request.headers.get('stripe-signature')!
 
+  const stripe = getStripe()
   let event
   try {
     event = stripe.webhooks.constructEvent(body, sig, process.env.STRIPE_WEBHOOK_SECRET!)
