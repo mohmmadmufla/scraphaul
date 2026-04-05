@@ -87,7 +87,7 @@ export default function PostJobPage() {
             required
             value={title}
             onChange={(e) => setTitle(e.target.value)}
-            className="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-orange-400"
+            className="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm text-gray-900 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-orange-400"
             placeholder="e.g. Old metal fencing removal"
           />
         </div>
@@ -121,7 +121,7 @@ export default function PostJobPage() {
             value={description}
             onChange={(e) => setDescription(e.target.value)}
             rows={4}
-            className="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-orange-400"
+            className="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm text-gray-900 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-orange-400"
             placeholder="Describe what needs to be hauled. Include size, quantity, and any special instructions for the driver."
           />
         </div>
@@ -136,7 +136,7 @@ export default function PostJobPage() {
               required
               value={address}
               onChange={(e) => setAddress(e.target.value)}
-              className="w-full border border-gray-200 rounded-lg pl-10 pr-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-orange-400"
+              className="w-full border border-gray-200 rounded-lg pl-10 pr-4 py-3 text-sm text-gray-900 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-orange-400"
               placeholder="Street address, Calgary, AB"
             />
           </div>
@@ -149,7 +149,7 @@ export default function PostJobPage() {
             type="text"
             value={estimatedWeight}
             onChange={(e) => setEstimatedWeight(e.target.value)}
-            className="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-orange-400"
+            className="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm text-gray-900 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-orange-400"
             placeholder="e.g. 500 lbs, one truck load, 2 rooms worth"
           />
         </div>
@@ -165,7 +165,7 @@ export default function PostJobPage() {
               step="0.01"
               value={price}
               onChange={(e) => setPrice(e.target.value)}
-              className="w-full border border-gray-200 rounded-lg pl-7 pr-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-orange-400"
+              className="w-full border border-gray-200 rounded-lg pl-7 pr-4 py-3 text-sm text-gray-900 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-orange-400"
               placeholder="0.00"
             />
           </div>
